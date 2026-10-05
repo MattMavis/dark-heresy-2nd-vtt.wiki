@@ -13,8 +13,8 @@
 | Bones of Cardinal Cassille | Near Unique | Common | 0 | PG 52 EI | Profane Object. The desecrated remains of a holy relic from the shrine world of Ossuar. If a bone suitable for combat is used to attack, it counts as a power… |
 | Candles of Ending | Near Unique | Common | 0 | PG 53 EI | Profane Object. Eight ivory-coloured candles that can only be lit after the wicks are dipped in the fresh blood of the owner. Lighting the candles does not… |
 | Carmine Aquila | Near Unique | Common | 0 | PG 53 EI | Profane Object. A thick metal sigil of the Imperium, its surface increasingly encrusted with a dark red film. If this cursed item is within 3 metres of an… |
-| Chalice of Tears | Near Unique | Common | 0 | PG 53 EI | Profane Object. An ornate metallic cup covered with elaborate filigree, whose waters are said to be the tears of redeemed heretics. He who dares to drink from… |
-| Chameleoline Cloak | Rare | Common | 0.5 | PG 170 CB | +20 Stealth. If wearer stationary during his turn, BS tests against him suffer -30 until start of his next turn. |
+| Chalice of Tears | Near Unique | Common | 0 | PG 53 EI | Profane Object. An ornate metallic cup covered with elaborate filigree, whose waters are said to be the tears of redeemed heretics. They who dares to drink… |
+| Chameleoline Cloak | Rare | Common | 0.5 | PG 170 CB | +20 Stealth. If wearer stationary during their turn, BS tests against them suffer -30 until start of their next turn. |
 | Chrono | Plentiful | Common | 0 | PG 170 CB | Personal timepiece. No direct game effect. |
 | Clothing | Abundant | Common | 2 | PG 170 CB | No inherent effect; availability varies with style at GM discretion. |
 | Combat Vest | Scarce | Common | 2 | PG 170 CB | No extra AP; holds 15 kg comfortably; held items drawn as a Free Action. Only one backpack or combat vest at a time. |
@@ -23,7 +23,7 @@
 | Cranial Leeches | Near Unique | Common | 0 | PG 59 EO | Xenos Relic. Alien grub-like creatures that implant themselves inside cranial tissue. A leech can be applied to a character's skin, and requires roughly 5… |
 | Cursed Carillon | Near Unique | Common | 0 | PG 48 EB | Daemonic Remnant. A legendary object said to predate Imperial Compliance, reported as a series of bells surrounded by rotted parchments; towns visited by the… |
 | Deadspace Earpiece | Very Rare | Common | 0 | PG 170 CB | Dampens high-volume sonic disturbances. +20 Toughness vs sonic effects or the auditory effects of Concussive. |
-| Empyrean Brain Mine | Very Rare | Common | 1 | PG 47 EB | A brain mine must be attached to an enemy through a successful Grapple action in melee combat. At the start of his turn for the following 3 rounds, the target… |
+| Empyrean Brain Mine | Very Rare | Common | 1 | PG 47 EB | A brain mine must be attached to an enemy through a successful Grapple action in melee combat. At the start of their turn for the following 3 rounds, the… |
 | Explosive Collar | Scarce | Common | 3 | PG 170 CB | 1 km remote; auto-detonates if out of range >5 min. Kills wearer instantly (counts as frag grenade at that spot). Removing without remote requires a Hard (-20)… |
 | Eye of Chaos | Near Unique | Common | 0 | PG 54 EI | Profane Object. An eight-sided icon of spiked metal resembling other marks of Chaos, with a fleshy, closed eye at its centre. The correct rituals required to… |
 | Farnov's Doorway | Near Unique | Common | 0 | PG 59 EO | Xenos Relic. A stone archway covered in wires and tubes and connected to the bodies of several dead xenos species, including what appears to be an Eldar… |

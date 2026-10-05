@@ -11,7 +11,7 @@
 | Carapace Greaves | Carapace | Body 0 / Head 0 / Arms 0 / Legs 5 | 0 | Rare | Common | 3 |  |
 | Carapace Helm | Carapace | Body 0 / Head 4 / Arms 0 / Legs 0 | 0 | Rare | Common | 2 |  |
 | Chainmail Suit | Basic | Body 3 / Head 0 / Arms 3 / Legs 3 | 35 | Common | Common | 15 |  |
-| Clone Field | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Near Unique | Common | 0.5 | The wearer of an active clone field doubles his degrees of success on successful Dodge tests. Once per round, a character wearing an active clone field may… |
+| Clone Field | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Near Unique | Common | 0.5 | The wearer of an active clone field doubles their degrees of success on successful Dodge tests. Once per round, a character wearing an active clone field may… |
 | Conversion Field | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Extremely Rare | Common | 1 | If blocks more than 12 points of damage from a single attack, counts as a Photon Flash Grenade. User not affected. |
 | Displacer Field | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Near Unique | Common | 2 | When successfully blocks an attack, user jumps in a random direction. Roll 3d10 for meters travelled. If all 3 numbers rolled are the same then user does not… |
 | Enforcer Light Carapace | Carapace | Body 5 / Head 5 / Arms 5 / Legs 5 | 45 | Rare | Common | 15 |  |
@@ -24,7 +24,7 @@
 | Flak Vest | Flak | Body 3 / Head 0 / Arms 0 / Legs 0 | 60 | Average | Common | 5 | Counts 1 AP higher against Blast. |
 | Flare Shield | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Extremely Rare | Common | 3 | Protection rating doubled against weapons with the Blast or Spray qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores… |
 | Heavy Leathers | Basic | Body 1 / Head 0 / Arms 1 / Legs 0 | 0 | Common | Common | 5 |  |
-| Heavy Power Armour | Power | Body 8 / Head 8 / Arms 8 / Legs 8 | 35 | Extremely Rare | Common | 65 | Grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of his Size (X) trait by 1. When used with the detachable… |
+| Heavy Power Armour | Power | Body 8 / Head 8 / Arms 8 / Legs 8 | 35 | Extremely Rare | Common | 65 | Grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of their Size (X) trait by 1. When used with the detachable… |
 | Icon of the Just | Force Field | Body 0 / Head 0 / Arms 0 / Legs 0 | 0 | Extremely Rare | Common | 0.5 | Opponents with the Daemonic trait suffer a 10 penalty to attack tests and Focus Power tests against the wearer. |
 | Imperial Guard Flak Armour | Flak | Body 4 / Head 4 / Arms 4 / Legs 4 | 50 | Scarce | Common | 11 | Counts 1 AP higher against Blast. |
 | Imperial Robes | Basic | Body 1 / Head 0 / Arms 1 / Legs 1 | 0 | Average | Common | 4 |  |

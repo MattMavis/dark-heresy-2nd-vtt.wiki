@@ -19,7 +19,7 @@
 | Mono | Scarce | Common | 0 | Any Low-Tech or Power Melee weapon. | Loses the Primitive quality (if it had it) and has its penetration increased by 2. No effect when power field is active. |
 | Motion Predictor | Very Rare | Common | 0.5 | Any Ranged weapon (except Low-Tech) Capable of Semi-Auto or Full Auto. | Gains +10 BS to Semi-Auto Burst or Full Auto. |
 | Omni-Scope | Near Unique | Common | 2 | Any ranged Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon of the Basic class. | Combines the benefits of a preysense sight, red-dot laser sight, and telescopic sight. |
-| Pentagramatic Wards | Extremely Rare | Common | 0 | Any armour. | Whenever a character with the Daemonic or Warp Instability trait becomes engaged in melee with the warded armour's wearer or begins his turn engaged with the… |
+| Pentagramatic Wards | Extremely Rare | Common | 0 | Any armour. | Whenever a character with the Daemonic or Warp Instability trait becomes engaged in melee with the warded armour's wearer or begins their turn engaged with the… |
 | Photo Sight | Very Rare | Common | 0.5 | Any ranged Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon of the Basic class. | No penalties due to darkness. |
 | Pistol Grip | Rare | Common | 0 | Any Basic ranged weapon. | Can be wielded in one hand without -20 penalty. Range is halved. |
 | Preysense Sight | Very Rare | Common | 0.5 | Any ranged Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon of the Basic class. | Suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception tests in the dark. |
@@ -38,5 +38,5 @@
 | Truesilver Gilding | Very Rare | Common | 0 | Any Low-Tech melee weapon. | Grants its wielder a bonus to tests to Parry the attacks of foes with the Daemonic trait equal to 5 times the wielders Willpower bonus. |
 | Truesilver Weaving | Extremely Rare | Common | 0 | Any Launcher, Low-Tech, or Solid Projectile ranged weapon. | Does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target… |
 | Unguents of Warding | Common | Common | 0 | Any armour. | Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must… |
-| Vox-Operated | Rare | Common | 0.5 | Any Pistol, Basic, Launcher, or Heavy weapon that is not of the Low-Tech type | With spoken commands, the operator can fire his gun, switch firing modes, and also change ammunition (should it be fitted with a fire selector). |
+| Vox-Operated | Rare | Common | 0.5 | Any Pistol, Basic, Launcher, or Heavy weapon that is not of the Low-Tech type | With spoken commands, the operator can fire their gun, switch firing modes, and also change ammunition (should it be fitted with a fire selector). |
 | Warpleech Canister | Very Rare | Common | 1 | Any Solid Projectile weapon without a silencer. | Gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. |

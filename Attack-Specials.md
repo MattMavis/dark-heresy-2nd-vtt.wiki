@@ -5,10 +5,10 @@
 | Name | Level | Description |
 | --- | --- | --- |
 | Accurate | — | The weapon is crafted for precision attacks, with perfectly crafted las-lenses or finely honed barrels. This grants an additional bonus of +10 to the firer's… |
-| Balanced | — | Carefully weighted, the weapon moves naturally with the user, making his parries more successful. Balanced weapons grant a +10 bonus to Weapon Skill tests made… |
+| Balanced | — | Carefully weighted, the weapon moves naturally with the user, making their parries more successful. Balanced weapons grant a +10 bonus to Weapon Skill tests… |
 | Blast | (set per weapon) | Attacks from this weapon explode on impact, hurling debris and shrapnel in all directions. When working out a hit from a Blast weapon, anyone within the… |
-| Concussive | (set per weapon) | Concussive weapons strike with a powerful impact strong enough to temporarily knock a foe senseless. When a target is struck by a Concussive weapon, he must… |
-| Corrosive | — | These weapons utilise highly caustic acids which cause damage to both the target and his equipment. If a target is struck by an attack from a Corrosive weapon,… |
+| Concussive | (set per weapon) | Concussive weapons strike with a powerful impact strong enough to temporarily knock a foe senseless. When a target is struck by a Concussive weapon, they must… |
+| Corrosive | — | These weapons utilise highly caustic acids which cause damage to both the target and their equipment. If a target is struck by an attack from a Corrosive… |
 | Crippling | (set per weapon) | Designed for cruelty and viciousness, crippling devices are favourites amongst those who prize pain and suffering. When a target suffers at least one wound… |
 | Defensive | — | A Defensive weapon, such as a shield, is intended to be used to block attacks and is awkward when used to attack. A weapon with this quality grants a +15 bonus… |
 | Felling | (set per weapon) | Felling weapons make a mockery of even the most resilient enemies, cutting dense tissue and bone with ease. When calculating damage from Felling weapons,… |
@@ -38,7 +38,7 @@
 | Spray | — | Spray weapons use large area-effect shots to strike more foes, sacrificing range for wider coverage. Unlike other weapons,they have just one range and, when… |
 | Storm | — | Firing with a hail of shots, these weapons strike so rapidly that enemies are filled with metal in an instant. This quality doubles the number of hits the… |
 | Tearing | — | These weapons call on spinning chainblades, serrated claws, burrowing projectiles, and other vicious means to rip apart targets. These weapons roll one extra… |
-| Toxic | (set per weapon) | Filled with malignant chemicals and fast acting poisons, toxic weapons bring down enemies through virulence and sickness. At the end of his turn, if a… |
+| Toxic | (set per weapon) | Filled with malignant chemicals and fast acting poisons, toxic weapons bring down enemies through virulence and sickness. At the end of their turn, if a… |
 | Twin-Linked | — | A Twin-Linked weapon represents two identical weapons connected together and set to fire at the same time, increasing the chances of scoring a hit by blasting… |
 | Unbalanced | — | Cumbersome, awkward to use, and often heavy, these are usually powerful offensively, but suffer in defence actions such as parrying. These weapons cannot be… |
 | Unreliable | — | A clear affront to the Omnissiah, Unreliable devices represent poorly designed, badly manufactured, or improperly consecrated weapons that are perhaps better… |

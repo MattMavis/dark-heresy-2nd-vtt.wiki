@@ -19,7 +19,7 @@
 | Kroot Rifle (Pulse Round) | Kroot Rifle | 1d10+5 | Energy | 1 |  |  | Very Rare |
 | Kroot Rifle (Sniper Round) | Kroot Rifle | 1d10+7 | Rending | 5 |  | Accurate | Very Rare |
 | Man-Stopper Bullets | Stub revolvers, stub automatics, hand cannons, sniper rifles, autopistols, and autoguns. |  |  | 3 |  |  | Scarce |
-| Nitidus Rounds | Combat shotguns, shotguns |  |  |  | When a psyker suffers damage from this weapon, he must make a Difficult (10) Willpower test or be Stunned for a number of rounds equal to his degrees of… |  | Very Rare |
+| Nitidus Rounds | Combat shotguns, shotguns |  |  |  | When a psyker suffers damage from this weapon, they must make a Difficult (10) Willpower test or be Stunned for a number of rounds equal to their degrees of… |  | Very Rare |
 | Psybolts | Bolt Weapons |  |  |  | Add +1 damage for every point of the users psy rating. Ignores all protective benefits granted by psychic powers. | Daemonbane, Sanctified | Extremely Rare |
 | Psyflame | Flame Weapons |  |  |  | Ignores any protective benefits granted by psychic powers. Targets in its area of effect suffer a penalty to the Agility test to avoid being hit equal to 5… | Sanctified | Very Rare |
 | Pulse Carbine (Photon Grenade) | Pulse Carbine |  |  |  |  | Blast (12) | Very Rare |

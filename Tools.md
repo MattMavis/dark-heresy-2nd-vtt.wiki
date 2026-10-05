@@ -4,7 +4,7 @@
 
 | Name | Availability | Craftsmanship | Weight | Description |
 | --- | --- | --- | --- | --- |
-| Adaptive Logis-Engine | Extremely Rare | Common | 4 | Place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (20) Security (Int) test. If successful, the engine… |
+| Adaptive Logis-Engine | Extremely Rare | Common | 4 | Place it onto the alien computer, lock, or other interface device that they wish to crack, and make a Hard (20) Security (Int) test. If successful, the engine… |
 | Auspex/Scanner | Scarce | Common | 0.5 | When used grants +20 to awareness tests and counts as a Free Action once per turn. With aTech-Usecan see through walls less than 50 cm, has a range of 50… |
 | Auto Quill | Scarce | Common | 0 | Grants +10 to recording data |
 | Clip/Drop Harness | Common | Common | 2 | Grants +30 to Climb tests and cannot fall if failed. |

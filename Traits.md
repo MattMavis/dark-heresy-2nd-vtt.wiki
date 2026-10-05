@@ -10,7 +10,7 @@
 | Baneful Presence | 0 |  | All suffer a 10 penalty to Willpower tests taken while within X metres of the creature. |
 | Bestial | 0 |  | Automatically passes Survival skill tests, test a Challenging (+0) Willpower test when frightened, startled, or injured. If it fails, the creature ees. |
 | Bike | 0 | PG 187 CB | The smallest sub-type of vehicles, bikes take many different forms, from the iron steeds ridden by the Adeptus Astartes, to the nimble darts of the Eldar,… |
-| Binaric Screech | 0 | DH2 - Adversaries | The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. He chooses a point… |
+| Binaric Screech | 0 | DH2 - Adversaries | The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. They choose a point… |
 | Blind | 0 |  | Cannot see. The Blind Fighting talent reduces the penalty to Weapon Skill tests as normal for Blind creatures, from 30 to 15. |
 | Brutal Charge | 0 |  | Deals an extra (X) points of damage on each hit it inicts that turn. |
 | Burrower | 0 |  | The number in parentheses (X) indicates its speed when burrowing. Can burrow through soil, rock, sand. When burrows, it leaves behind a tunnel. Characters with… |
@@ -43,7 +43,7 @@
 | Regeneration | 0 |  | Each round, at the start of its turn, the creature can make a Toughness test to remove an amount of damage indicated in the parentheses after the trait. |
 | Rugged | 0 | PG 189 CB | Robust power systems, modular armour plates, and redundant fuel systems can make a vehicle far easier to repair, saving time and resources and allowing the… |
 | Sanctioned | 0 |  | Avoid Corruption from Psyker elite advance; start at psy rating 2. |
-| Shady Deals | 0 | DH2 - Adversaries | This creature can use its illicit connections to acquire hard-to-find items for player characters. If a PC uses this, he gains a +10 bonus to his next… |
+| Shady Deals | 0 | DH2 - Adversaries | This creature can use its illicit connections to acquire hard-to-find items for player characters. If a PC uses this, they gain a +10 bonus to their next… |
 | Shove | 0 | DH2 - Adversaries | When this creature successfully inflicts damage with a melee attack, it can choose to shove its target away in addition to dealing damage. The target suffers… |
 | Size | 0 |  | Determines creature size and benefits. |
 | Skimmer | 0 | PG 189 CB | It moves roughly 2 metres above the ground at all times, in much the same way as people and creatures with the Hoverer trait, but can adjust that height… |
@@ -53,7 +53,7 @@
 | Stuff of Nightmares | 0 |  | Become immune to most conditions that would harm normal creatures. Count as having the Undying trait, and are completely immune to most environmental hazards,… |
 | Sturdy | 0 |  | +20 bonus to resist grapple, Knock Down, and Takedown. |
 | Touched by the Fates | 0 |  | NPC has Fate points. |
-| Toxic | 0 |  | Gain poisonous attack. When damaged must make a Toughness test at the end of his turn with a penalty equal to 10 times the number in parentheses (X), or suffer… |
+| Toxic | 0 |  | Gain poisonous attack. When damaged must make a Toughness test at the end of their turn with a penalty equal to 10 times the number in parentheses (X), or… |
 | Undying | 0 |  | It cannot be harmed by diseases, poisons, or toxic effects. It also has no need to breathe, and thus can survive unaided in a vacuum. |
 | Unnatural Characteristic | 0 |  | Increases one characteristic bonus. |
 | Unnatural Senses | 0 |  | Perceive surroundings by uncanny means. Includes a range in metres indicated by the number in parentheses (X). |
